@@ -42,9 +42,9 @@ Sprawdzenie: zapisać nową notatkę i sprawdzić listę bez ponownego uruchamia
 
 **K3. Pusta notatka**
 
-Kiedy użytkownik pozostawi pusty tytuł, to przycisk zapisu będzie nieaktywny i notatka nie zostanie zapisana.
+Kiedy użytkownik pozostawi pusty tytuł, to zapisanie notatki nie będzie możliwe.
 
-Sprawdzenie: pozostawić pole tytułu puste, sprawdzić stan przycisku i zawartość pliku.
+Sprawdzenie: pozostawić pusty tytuł, spróbować zapisać notatkę i sprawdzić, czy nie pojawił się nowy wpis.
 
 **K4. Ponowne uruchomienie**
 
@@ -61,6 +61,4 @@ Sprawdzenie: zmierzyć czas od uruchomienia programu do wyświetlenia gotowego i
 ## 6. Do ustalenia
 
 - [DO USTALENIA] Czy lista ma być aktualizowana również po zmianie pliku poza programem?
-- [DO USTALENIA] Jak dokładnie ma wyglądać pojedynczy wpis w pliku Markdown?
 - [DO USTALENIA] Jakie zachowanie oznacza bezpieczny zapis i co ma się stać, gdy zapis się nie powiedzie?
-
